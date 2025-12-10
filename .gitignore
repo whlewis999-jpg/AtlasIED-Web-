@@ -1,0 +1,17 @@
+/atlasied-home-2023(2).zip
+
+# Large design files
+*.psd
+*.psdt
+*.ai
+*.mp4
+*.zip
+*.tif
+*.tiff
+*.eps
+*.NEF
+
+# System files
+.DS_Store
+*/.DS_Store
+**/.DS_Store

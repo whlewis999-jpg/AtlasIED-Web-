@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AtlasIED Demo Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://staging.atlasied.com/Themes/AtlasIED/Content/css/styles.css?20250703101040" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Themes/AtlasIED/Content/css/main.css?20241122120934" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Themes/AtlasIED/Content/css/alternate.css?20241023103450" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Themes/AtlasIED/Content/css/custom.css?20250814162207" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Themes/AtlasIED/Content/css/animations.css?20240521095338" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Content/css/common.css?2" rel="stylesheet" type="text/css" />
+  <link href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Content/css/jquery.bxslider.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Themes/AtlasIED/Content/css/atlasied-css-home-page.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/fonts/pe-icon-7-stroke/css/pe-icon-7-stroke.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/fonts/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css?family=Raleway:500,800" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/css/SliderRevolution.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/plugins/revslider-particles-addon/public/assets/css/revolution.addon.particles.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/plugins/revslider-polyfold-addon/public/assets/css/revolution.addon.polyfold.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/plugins/revslider-typewriter-addon/public/assets/css/revolution.addon.typewriter.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/SevenSpikes.Nop.Plugins.ProductRibbons/Styles/Ribbons.common.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Plugins/SevenSpikes.Nop.Plugins.ProductRibbons/Themes/DefaultClean/Content/Ribbons.css" rel="stylesheet" type="text/css" />
+  <link href="https://staging.atlasied.com/Content/fancybox/jquery.fancybox-2.1.5.css" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto:ital,wght@@0,100;0,300;0,400;0,500;0,700;1,100;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,300;1,400;1,600;1,700;1,800&display=swap" rel="stylesheet" type="text/css" />
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js" type="text/javascript"></script>
+  <script src="https://code.jquery.com/jquery-migrate-3.0.1.min.js" type="text/javascript"></script>
+  <script src="https://ajax.aspnetcdn.com/ajax/jquery.validate/1.15.1/jquery.validate.min.js" type="text/javascript"></script>
+  <script src="https://ajax.aspnetcdn.com/ajax/mvc/5.2.3/jquery.validate.unobtrusive.min.js" type="text/javascript"></script>
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js" type="text/javascript"></script>
+  <script src="https://ajax.aspnetcdn.com/ajax/modernizr/modernizr-2.8.3.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/scripts/public.common.min.js?" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/scripts/public.ajaxcart.min.js" type="text/javascript"></script>
+  <script src="/scripts/headroom.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/scripts/jquery.headroom.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/scripts/jquery.fancybox-2.1.5.pack.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Scripts/jquery.maskedinput.min.js" type="text/javascript"></script>
+  <script src="https://js.hscta.net/cta/current.js" type="text/javascript"></script>
+  <script src="/Scripts/jquery.bxslider.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Scripts/atlasied-homepage.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/js/jquery.themepunch.tools.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/js/jquery.themepunch.revolution.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/js/extensions/revolution.extensions.combined.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/plugins/revslider-particles-addon/public/assets/js/revolution.addon.particles.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/plugins/revslider-polyfold-addon/public/assets/js/revolution.addon.polyfold.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/plugins/revslider-typewriter-addon/public/assets/js/revolution.addon.typewriter.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/Mitek.Widgets.SliderRevolution/Content/plugins/revslider-whiteboard-addon/public/assets/js/revolution.addon.whiteboard.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/SevenSpikes.Nop.Plugins.ProductRibbons/Scripts/jquery.json-2.4.min.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/SevenSpikes.Core/Scripts/SevenSpikesExtensions.js" type="text/javascript"></script>
+  <script src="https://staging.atlasied.com/Plugins/SevenSpikes.Nop.Plugins.ProductRibbons/Scripts/ProductRibbons.min.js" type="text/javascript"></script>
+</head>
+<body>
+  <!-- Main Content Container -->
+  <div class="main-container">
+    <!-- Solutions Section -->
+    <section class="solutions-section">
+      <div class="main-container">
+        <p class="subtitle">MARKETS</p>
+        <h2 class="main-title">Systems &amp; Solutions</h2>
+        <div class="carousel-wrapper" id="solutions-carousel-wrapper">
+          <button class="carousel-button prev">&lt;</button>
+          <div class="carousel">
+            <div class="carousel-track">
+              <a href="https://pages.atlasied.com/k12-education" class="carousel-card-link">
+                <div class="carousel-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Solutions-education.jpg" alt="Education">
+                  <div class="carousel-card-caption">Education</div>
+                </div>
+              </a>
+              <a href="https://pages.atlasied.com/healthcare" class="carousel-card-link">
+                <div class="carousel-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Solutions-healthcare.jpg" alt="Healthcare">
+                  <div class="carousel-card-caption">Healthcare</div>
+                </div>
+              </a>
+              <a href="https://pages.atlasied.com/corporate" class="carousel-card-link">
+                <div class="carousel-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Solutions-corperate.jpg" alt="Corporate">
+                  <div class="carousel-card-caption">Corporate</div>
+                </div>
+              </a>
+              <a href="https://pages.atlasied.com/transportation" class="carousel-card-link">
+                <div class="carousel-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Solutions-transportation.jpg" alt="Transportation">
+                  <div class="carousel-card-caption">Transportation</div>
+                </div>
+              </a>
+              <a href="https://pages.atlasied.com/hospitality-retail" class="carousel-card-link">
+                <div class="carousel-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Solutions-retail.jpg" alt="Retail">
+                  <div class="carousel-card-caption">Hospitality &amp; Retail</div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <button class="carousel-button next">&gt;</button>
+        </div>
+        <div class="solutions-description">
+          AtlasIED delivers advanced commercial audio and communication solutions tailored to the unique needs of the education, healthcare, corporate, hospitality, retail, and transportation sectors to name a few. Our scalable technologies enhance safety, streamline operations, and elevate user experiences across diverse environments, from classrooms and hospitals to corporate offices, hotels, retail spaces, and transit hubs. With over 90 years of industry expertise, AtlasIED ensures reliable, high performance audio systems that integrate into any infrastructure, supporting businesses of all sizes in achieving their safety, privacy, business, and communication goals.
+        </div>
+        <div class="solutions-button-container">
+          <a href="https://www.atlasied.com/markets" class="solutions-button">DISCOVER MORE</a>
+        </div>
+      </div>
+    </section>
+
+     <!-- Accomplishments Section -->
+     <section class="accomplishments accomplishments-bg">
+      <div class="container accomplishments-container">
+        <!-- Subtitle -->
+        <p class="subtitle">STATISTICS</p>
+        <!-- Main Title -->
+        <h2 class="main-title">AtlasIED's Accomplishments</h2>
+        <!-- Cards Container -->
+        <div class="accomplishments-cards-new">
+            <!-- Card 1: Years in Business -->
+            <div class="card-new">
+                <div class="card-icon card-icon-1">90+</div>
+                <h3 class="card-title">Years in Business</h3>
+                <p class="card-text">With over 90 years of industry leadership, AtlasIED has been at the forefront of commercial audio innovation since 1934. Our enduring commitment to quality and reliability has made us a trusted partner in delivering cutting-edge sound and communication solutions across diverse industries.</p>
+            </div>
+            <!-- Card 2: U.S. Airports -->
+            <div class="card-new">
+                <div class="card-icon card-icon-2">87%</div>
+                <h3 class="card-title">U.S. Airports</h3>
+                <p class="card-text">AtlasIED is trusted by 87% of U.S. airports and 67% worldwide for their for their critical audio and communication needs. From background music, our audio solutions ensure travelers stay informed and engaged in some of the nation's busiest transportation hubs.</p>
+            </div>
+            <!-- Card 3: First in Innovation -->
+            <div class="card-new">
+                <div class="card-icon card-icon-3">1<sup>ST</sup></div>
+                <h3 class="card-title">First in Innovation</h3>
+                <p class="card-text">First IP-enabled loudspeaker for mass communication (introduced in 2005). The IPX you see today is the third generation of our original design with more capabilities, form factors, and applications. 
+                  Over 350,000 IPX IP-endpoints deployed throughout the U.S. for mass communication, public address, and intercom.
+                </p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+     <!-- Popular Categories Section -->
+    <section class="popular-categories">
+        <div class="container">
+            <p class="subtitle">PRODUCTS</p>
+            <h2 class="main-title">Popular Categories</h2>
+            <div class="category-cards">
+                <!-- Card 1 -->
+                <a href="https://www.atlasied.com/loudspeakers-horns-surface-mount-speakers" class="category-card-link">
+                  <div class="category-card">
+                      <img src="https://i.atlasied.com/atlasied/home-page/Surface-Mount-Speaker.png" alt="Surface Mount Loudspeakers">
+                      <div class="category-card-content">
+                          <h3>Surface Mount Loudspeakers</h3>
+                          <p>Comprehensive selection of loudspeakers for a variety of applications and installation requirements.</p>
+                          <span>LEARN MORE &gt;</span>
+                      </div>
+                  </div>
+                </a>
+                <!-- Card 2 -->
+                <a href="https://www.atlasied.com/loudspeakers-horns-in-ceiling-loudspeakers" class="category-card-link">
+                  <div class="category-card">
+                      <img src="https://i.atlasied.com/atlasied/home-page/In-Ceiling-Speaker.png" alt="In-Ceiling Loudspeakers">
+                      <div class="category-card-content">
+                          <h3>In-Ceiling Loudspeakers</h3>
+                          <p>A wide selection of ceiling speakers for sound reinforcement, music, paging & signaling.</p>
+                          <span>LEARN MORE &gt;</span>
+                      </div>
+                  </div>
+                </a>
+                <!-- Card 3 -->
+                <a href="https://www.atlasied.com/ip-enabled-solutions" class="category-card-link">
+                  <div class="category-card">
+                      <img src="https://i.atlasied.com/atlasied/home-page/IPX-Devices.png" alt="IP Solutions">
+                      <div class="category-card-content">
+                          <h3>IP Solutions</h3>
+                          <p>IP based speakers and software for an integrated security and communications platform, all types and sizes.</p>
+                          <span>LEARN MORE &gt;</span>
+                      </div>
+                  </div>
+                </a>
+                <!-- Card 4 -->
+                <a href="https://www.atlasied.com/signal-processing" class="category-card-link">
+                  <div class="category-card">
+                      <img src="https://i.atlasied.com/atlasied/home-page/Processor.png" alt="DSP / Signal Processors">
+                      <div class="category-card-content">
+                          <h3>DSP &#47; Signal Processors</h3>
+                          <p>Flexible selection of network audio, DSP, I&#47;O, user controls and mobile control apps.</p>
+                          <span>LEARN MORE &gt;</span>
+                      </div>
+                  </div>
+                </a>
+            </div>
+        </div>
+    </section>
+     <!-- Design Assistance Section -->
+    <section class="design-assistance">
+        <div class="cta-container">
+            <div class="cta-image">
+                <img src="https://i.atlasied.com/atlasied/home-page/blueprint.png" alt="Architectural Blueprints">
+            </div>
+            <div class="cta-content">
+                <h2>Design Assistance</h2>
+                <p>Need help with your project design and product placement? Contact our <strong>COST-FREE</strong> design assistance team!</p>
+                <a href="https://www.atlasied.com/design-assistance" class="cta-button">CONTACT DESIGN</a>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+      <div class="testimonials-bg">
+        <div class="main-container">
+          <p class="subtitle">TESTIMONIALS</p>
+          <h2 class="main-title">What Our Clients Say</h2>
+          <div class="carousel-wrapper" id="testimonials-carousel-wrapper">
+            <button class="carousel-button prev">&lt;</button>
+            <div class="carousel">
+              <div class="carousel-track">
+                <!-- Card 1 Sea Bird Cafe-->
+                <div class="carousel-card testimonial-card">
+                  <div class="testimonial-text-area">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>&#34;That's what I live for. In the Seabird&#39;s case, staff directly equate the sound quality with their ability to entertain people. The Atlas+Fyne IsoFlare are incredible loudspeakers, and I will definitely use them again.&#34;</p>
+                    <div class="testimonial-author"><span>Russell Jackson</span></div>
+                    <div class="testimonial-company"><span>Food and Beverage Manager at the Seabird Ocean Resort and Spa</span></div>
+                  </div>
+                  <div class="testimonial-arrow"></div>
+                  <div class="testimonial-image-area">
+                    <img src="https://i.atlasied.com/atlasied/home-page/Testimonial-the-Sea-Bird-logo.png" alt="The Sea Bird Ocean Resort and Spa Logo">
+                  </div>
+                </div>
+                <!-- Card 2 Imaculata Church-->
+                <div class="carousel-card testimonial-card">
+                  <div class="testimonial-text-area">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>&#34;Considering the results and the system’s outstanding performance, I will definitely keep Aimline and AtlasIED in mind for future projects.”&#34;</p>
+                    <div class="testimonial-author"><span>Guido Guidi</span></div>
+                    <div class="testimonial-company"><span>AV Consultant</span></div>
+                  </div>
+                  <div class="testimonial-arrow"></div>
+                  <div class="testimonial-image-area">
+                    <img src="https://i.atlasied.com/atlasied/home-page/Testimonial-church-logo.png" alt="Immacolata e San Martino a Montughi - logo">
+                  </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="carousel-card testimonial-card">
+                  <div class="testimonial-text-area">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>&#34;Given the need for controlled directivity sound lines &#45; and the constraints imposed on loudspeaker placement &#45; the Aimline ALX&#45;16D digitally steerable arrays model immediately proved to be a great fit. We also upgraded the original processor to take advantage of the Dante connection.&#34;</p>
+                    <div class="testimonial-author"><span>Dan Smith</span></div>
+                    <div class="testimonial-company"><span>AV Manager</span></div>
+                  </div>
+                  <div class="testimonial-arrow"></div>
+                  <div class="testimonial-image-area">
+                    <img src="https://i.atlasied.com/atlasied/home-page/Testimonial-Lansing-logo-v2.png" alt="Lansing School District">
+                  </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="carousel-card testimonial-card">
+                  <div class="testimonial-text-area">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>&#34;I felt 100&#37; confident that the solution was fail&#45;safe using AtlasIED. I have never been so impressed by a company such as AtlasIED.&#34;</p>
+                    <div class="testimonial-author"><span>Jeff Aldrich</span></div>
+                    <div class="testimonial-company"><span>FNEFL - Communications & PR Manager</span></div>
+                  </div>
+                  <div class="testimonial-arrow"></div>
+                  <div class="testimonial-image-area">
+                    <img src="https://i.atlasied.com/atlasied/home-page/FNEF-logo.png" alt="Feeding Northeast Florida Logo">
+                  </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="carousel-card testimonial-card">
+                  <div class="testimonial-text-area">
+                    <div class="testimonial-quote">&ldquo;</div>
+                    <p>&#34;Incorporating music throughout the facility is vital to enhance and uplift our guests&#39; senses while adding emotion to our spaces.&#34;</p>
+                    <div class="testimonial-author"><span>Chalisa Teinpothong</span></div>
+                    <div class="testimonial-company"><span>Managing Director</span></div>
+                  </div>
+                  <div class="testimonial-arrow"></div>
+                  <div class="testimonial-image-area">
+                    <img src="https://i.atlasied.com/atlasied/home-page/chi-hotel-logo.png" alt="CHI Art Series Hotel Logo">
+                  </div>
+                </div>
+                <!-- Add more cards as needed -->
+              </div>
+            </div>
+            <button class="carousel-button next">&gt;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Support CTA Section -->
+    <section class="support-assistance">
+      <div class="cta-container support-cta-container">
+        <div class="cta-content">
+          <h2>Support & Services</h2>
+          <p>This PDF "Cheat Sheet" provides links for support and services such as tech support, placing PO's, filing warranty claims, and more.</p>
+          <a href="https://onmitek.sharepoint.com/sites/Marketing-Assets/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FMarketing%2DAssets%2FShared%20Documents%2FDocuments%2FAtlasIED%2FCollateral%2FATS007143%20Support%20Cheat%20Sheet%5FRevB%20Folder%2FATS007143%20Support%20Cheat%20Sheet%5FRevB%2Epdf&parent=%2Fsites%2FMarketing%2DAssets%2FShared%20Documents%2FDocuments%2FAtlasIED%2FCollateral%2FATS007143%20Support%20Cheat%20Sheet%5FRevB%20Folder" target="_blank" class="cta-button">DOWNLOAD CHEAT SHEET</a>
+        </div>
+        <div class="cta-image">
+          <img src="https://i.atlasied.com/atlasied/home-page/support-image.png" alt="Support Team">
+        </div>
+      </div>
+    </section>
+    <!-- Tech Trends Section -->
+    <section class="tech-trends-section">
+  <div class="tech-trends-header">
+    <p class="subtitle">AtlasIED</p>
+        <h2 class="main-title">Tech Trends</h2>
+  </div>
+  <div class="tech-trends-cards">
+    <div class="tech-trends-card">
+      <div class="tech-trends-card-top">
+        <a href="https://blog.atlasied.com/what-is-the-importance-of-comprehensive-communication-systems-in-schools-atlasied" target="_blank"><h3>What is The Importance of Comprehensive Communication Systems in Schools?</h3></a>
+        <p>K12 Education</p>
+      </div>
+      <div class="tech-trends-card-bottom">
+        <img src="https://i.atlasied.com/atlasied/home-page/Blog-Education.jpg" alt="Education Blog image">
+        <div class="tech-trends-card-content">
+          <p>In today's K-12 educational landscape, effective communication is essential for ensuring safety, efficiency, and student success. Schools operate like small communities, with constant movement between classrooms, hallways, cafeterias, and outdoor spaces. To manage both daily operations and emergency situations, modern school mass communication systems have become a critical investment.</p>
+          <a href="https://blog.atlasied.com/what-is-the-importance-of-comprehensive-communication-systems-in-schools-atlasied" target="_blank"><button class="tech-trends-card-btn">READ MORE &gt;</button></a>
+        </div>
+      </div>
+    </div>
+    <div class="tech-trends-card">
+      <div class="tech-trends-card-top">
+        <a href="https://blog.atlasied.com/how-are-av-hardware-and-network-solutions-transforming-transportation-systems-atlasied" target="_blank"><h3>How are AV Hardware and Network Solutions Transforming Transportation Systems?</h3></a>
+        <p>Mass Transportation</p>
+      </div>
+      <div class="tech-trends-card-bottom">
+        <img src="https://i.atlasied.com/atlasied/home-page/Blog-Transportation.jpg" alt="Mass Communication Solutions">
+        <div class="tech-trends-card-content">
+          <p>Discover how AV hardware and IP-based communication systems are reshaping modern transportation. From real-time announcements and emergency alerts to streamlined operations and improved passenger experiences, integrated AV solutions are driving safety, efficiency, and connectivity across airports, subways, and transit hubs. Learn how these technologies are shaping the future. </p>
+          <a href="https://blog.atlasied.com/how-are-av-hardware-and-network-solutions-transforming-transportation-systems-atlasied" target="_blank"><button class="tech-trends-card-btn">READ MORE &gt;</button></a>
+        </div>
+      </div>
+    </div>
+    <div class="tech-trends-card">
+      <div class="tech-trends-card-top">
+        <a href="https://blog.atlasied.com/enhancing-patient-safety-threat-detection-in-healthcare-facilities" target="_blank"><h3>Enhancing Patient Safety: Threat Detection in Healthcare Facilities...</h3></a>
+        <p>Health Care</p>
+      </div>
+      <div class="tech-trends-card-bottom">
+        <img src="https://i.atlasied.com/atlasied/home-page/Blog-healthcare.jpg" alt="Technology Partners">
+        <div class="tech-trends-card-content">
+          <p>Rapid detection and response to potential threats in healthcare environments are critical to maintaining secure and efficient care. One emerging technology that is revolutionizing threat detection is IntelliSee, an advanced AI-based system designed to analyze digital camera feeds and identify various risks. When integrated with AtlasIED’s mass communication solution, this technology creates a powerful, responsive safety network that ensures swift action in critical situations. </p>
+          <a href="https://blog.atlasied.com/enhancing-patient-safety-threat-detection-in-healthcare-facilities" target="_blank"><button class="tech-trends-card-btn">READ MORE &gt;</button></a>
+        </div>
+      </div>
+    </div>
+    <div class="tech-trends-card">
+      <div class="tech-trends-card-top">
+        <a href="https://blog.atlasied.com/securing-your-connected-devices-11-pillars-of-ironclad-security" target="_blank"><h3>Securing Your Connected Devices: 11 Pillars of Ironclad Security... </h3></a>
+        <p>Tech Tips, Security</p>
+      </div>
+      <div class="tech-trends-card-bottom">
+        <img src="https://i.atlasied.com/atlasied/home-page/Blog-Tech-Tips.jpg" alt="Securing Your Connected Devices">
+        <div class="tech-trends-card-content">
+          <p>The benefits of cloud connectivity for hardware and device manufacturers and their customers can be substantial. Yet hardware manufacturers remain understandably hesitant to connect their devices to the cloud – primarily owing to security concerns. What are the key capabilities manufacturers need to effectively secure devices and enjoy the full potential of revenue, functionality and user experience that device connectivity offers?</p>
+          <a href="https://blog.atlasied.com/securing-your-connected-devices-11-pillars-of-ironclad-security" target="_blank"><button class="tech-trends-card-btn">READ MORE &gt;</button></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+    <!-- Friends of AtlasIED Section -->
+    <section class="friends-section">
+      <div class="friends-bg">
+        <div class="main-container">
+          <p class="friends-subtitle">PARTNERS</p>
+          <h2 class="friends-title">Friends of AtlasIED</h2>
+          <div class="carousel-wrapper" id="friends-carousel-wrapper">
+            <button class="carousel-button prev">&lt;</button>
+            <div class="carousel">
+              <div class="carousel-track">
+                
+                 <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-avixa-logo.jpg" alt="Avixa Logo">
+                </div>
+                 <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-bicsi-logo.jpg" alt="Bicsi Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-cisco-logo.jpg" alt="Cisco Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-pass-logo.jpg" alt="PASS Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-psa-logo.jpg" alt="Friends PSA Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-American-ass-of-airport-executives-logo.jpg" alt="American Ass Of Airport Executives Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-etc-education-logo.jpg" alt="ETC Education Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-nsca-logo.jpg" alt="NSCA Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-PSNI-Global-logo.jpg" alt="PSNI Global Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-PSNI-Global-logo.jpg" alt="PSNI Global Logo">
+                </div>
+                <div class="carousel-card friends-card">
+                  <img src="https://i.atlasied.com/atlasied/home-page/Friends-avaya-dev-connect-logo.jpg" alt="Avaya Dev Connect Logo">
+                </div>
+                
+                <!-- Add more partner logos as needed -->
+              </div>
+            </div>
+            <button class="carousel-button next">&gt;</button>
+          </div>
+          <p class="friends-disclaimer">All third party company names are trademarks™ or registered® trademarks of their respective holders. Use does not imply any endorsement by them.</p>
+        </div>
+      </div>
+    </section>
+    <!-- Partners Section -->
+    <section class="partners-section">
+      <div class="partners-bg">
+        <div class="main-container partners-container">
+          
+          <div class="partners-logos">
+            <div class="partner-logo">
+             <a href="https://www.techforguestexperience.com/" target="_blank"><img src="https://i.atlasied.com/atlasied/home-page/experience-logo.jpg" alt="Tech for Safer Schools"></a>
+            </div>
+            <div class="partner-logo">
+              <a href="https://www.modernofficeacoustics.com/" target="_blank"><img src="https://i.atlasied.com/atlasied/home-page/modern-office-logo.jpg" alt="Modern Office Acoustics"></a>
+            </div>
+            <div class="partner-logo">
+              <a href="https://www.techforsaferschools.com/" target="_blank"><img src="https://i.atlasied.com/atlasied/home-page/tech-for-safer-schools-logo.jpg" alt="Tech for Guest Experience"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="https://staging.atlasied.com/Scripts/atlasied-homepage.js"></script>
+  <script>
+// Friends Carousel Logic - Infinite Scroll (no dot navigation)
+(function() {
+  const wrapper = document.getElementById('friends-carousel-wrapper');
+  if (!wrapper) return;
+  const track = wrapper.querySelector('.carousel-track');
+  const cards = track.querySelectorAll('.friends-card');
+  const prevBtn = wrapper.querySelector('.carousel-button.prev');
+  const nextBtn = wrapper.querySelector('.carousel-button.next');
+  let currentIndex = 0;
+  const visibleCount = 3;
+
+  function updateCarousel() {
+    cards.forEach((card, i) => {
+      card.style.display = (i >= currentIndex && i < currentIndex + visibleCount) ? 'flex' : 'none';
+    });
+  }
+
+  prevBtn.addEventListener('click', function() {
+    currentIndex = (currentIndex - 1 + cards.length) % cards.length;
+    if (currentIndex + visibleCount > cards.length) {
+      currentIndex = 0;
+    }
+    updateCarousel();
+  });
+  nextBtn.addEventListener('click', function() {
+    currentIndex = (currentIndex + 1) % cards.length;
+    if (currentIndex + visibleCount > cards.length) {
+      currentIndex = 0;
+    }
+    updateCarousel();
+  });
+
+  updateCarousel();
+})();
+</script>
+</body>
+</html>

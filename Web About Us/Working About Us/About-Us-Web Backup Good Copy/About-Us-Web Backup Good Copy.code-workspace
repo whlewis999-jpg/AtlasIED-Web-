@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../About-Us-Web"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "About-Us-Web Backup Good Copy"
+	}
+}
