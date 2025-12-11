@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700">
+<link rel="stylesheet" href="https://use.typekit.net/fth5iag.css">
+<link rel="stylesheet" href="history.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<title>Parallax Effect with ScrollTrigger</title>
+</head>
+
+<body>
+<section>
+  <div id="parallax1" class="parallax-item">
+    <h2 style="text-align: center;">Div 1
+      <p style="font-size: 10px;text-align:center;">This is just text to see what is happening</p>
+    </h2>
+    
+  </div>
+  <div class="parallax-item">
+    <h2>Div 2</h2>
+  </div>
+  <div id="mountain-parallax" class="parallax-item">
+    <h2>Div 3</h2>
+  </div>
+  <div class="parallax-item">
+    <h2>Div 4</h2>
+  </div>
+</section>
+
+<script>
+// GSAP ScrollTrigger Parallax Implementation
+gsap.registerPlugin(ScrollTrigger);
+
+console.log("ScrollTrigger loaded"); // Debug log
+
+// Parallax for Div 1
+gsap.to("#parallax1", {
+  backgroundPositionY: "-50%",
+  ease: "none",
+  scrollTrigger: {
+    trigger: "#parallax1",
+    start: "top bottom",
+    end: "bottom top",
+    scrub: 1,
+  }
+});
+
+// Parallax for Div 3  
+gsap.to("#mountain-parallax", {
+  backgroundPositionY: "-50%", 
+  ease: "none",
+  scrollTrigger: {
+    trigger: "#mountain-parallax",
+    start: "top bottom",
+    end: "bottom top",
+    scrub: 1,
+  }
+});
+</script>
+</body>
+</html>

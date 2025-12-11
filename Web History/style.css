@@ -1,0 +1,461 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    font-family: 'Roboto', Arial, sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    background: white;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.4));
+    min-height: 600px;
+    z-index: 10;
+}
+
+/* Dedicated shadow element */
+.hero-shadow {
+    height: 50px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), transparent);
+    position: relative;
+    z-index: 5;
+    margin-bottom: -50px; /* Overlap slightly with timeline */
+}
+
+/* Remove the pseudo-element shadow since we're using a dedicated element */
+.hero::after {
+    display: none;
+}
+
+.hero-bg {
+    position: absolute;
+    top: -5%;
+    left: -5%;
+    width: 110%;
+    height: 110%;
+    background: url('images/Newspaper-header-v7.jpg') center/cover no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    z-index: 1;
+    min-width: 100vw;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 10;
+    color: white;
+    max-width: 800px;
+    padding: 50px 50px;
+    background-color: rgba(43, 43, 43, 0.8);
+    border-radius: 3px;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: #ffffff 5px solid;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, .5);
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    opacity: 0;
+    font-weight: 600;
+    font-family: 'Montserrat', Arial, sans-serif;
+    color: #006cb7
+}
+
+.hero .subtitle {
+    font-size: 1.5rem;
+    opacity: 0;
+    margin-bottom: 2rem;
+    font-weight: 300;
+    color: #ffffff;
+    padding-top: 20px;
+}
+
+.hero .year {
+    font-size: 1rem;
+    opacity: 0;
+    color: #2a2a2a;
+    font-weight: 600;
+    font-family: 'Roboto', Arial, sans-serif;
+    background-color: #ffffff;
+    border: 1px solid #2a2a2a;
+    border-radius: 3px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    padding: 5px 0px;
+}
+
+/* Timeline Container */
+.timeline {
+    position: relative;
+    background: white;
+    padding: 100px 0;
+    margin-top: 30px; /* Create space for hero shadow to be visible */
+}
+
+.timeline {
+    --line-scale: 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: #006cb7;
+    transform: translateX(-50%) scaleY(var(--line-scale));
+    transform-origin: top center;
+}
+
+/* Timeline Items */
+.timeline-item {
+    position: relative;
+    width: 100%;
+    margin: 200px 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.timeline-content {
+    width: 45%;
+    padding: 60px;
+    background: white;
+    border-radius: 3px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transform: translateY(100px);
+    position: relative;
+    z-index: 10;
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+    margin-left: 6%;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    margin-left: 50%;
+}
+
+.timeline-image {
+    position: absolute;
+    width: 50%;
+    height: 500px; /* Fixed height instead of 80vh for better consistency */
+    background-size: cover;
+    background-position: center;
+    border-radius: 3px;
+    opacity: 0;
+    transform: scale(0.8);
+}
+
+.timeline-item:nth-child(odd) .timeline-image {
+    right: 5%;
+}
+
+.timeline-item:nth-child(even) .timeline-image {
+    left: 5%;
+}
+
+.timeline-year {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    background:  #006cb7;
+    color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    z-index: 15;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border : 3px solid white;
+}
+
+.timeline-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #1a1a1a;
+    font-weight: 300;
+}
+
+.timeline-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #1a1a1a;
+    margin-bottom: 2rem;
+    margin-right: 30px;
+    text-align: justify;
+}
+
+/* Default timeline stats layout - desktop */
+.timeline-stats {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-top: 30px;
+    align-items: center;
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat.logo-stat {
+    margin-left: auto;
+    text-align: right;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #006cb7;
+    display: block;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Parallax Backgrounds */
+.parallax-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    z-index: -1;
+    opacity: 0;
+}
+
+.bg-1 { background-image: url('images/WWII-Atlas.jpg'); }
+.bg-2 { background-image: url('images/mountain-bkgd.jpg'); }
+.bg-3 { background-image: url('images/MTN-BKGD.jpg'); }
+.bg-4 { background-image: url('images/dawns-Early-Light-Image.jpg'); }
+
+/* Footer */
+.footer {
+    background: white url('images/footer-bg.png') center/cover no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: #1a1a1a;
+    padding: 100px 50px;
+    text-align: center;
+    border-bottom: 10px solid #1a1a1a;
+}
+
+.footer h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    opacity: 0;
+    color: #006cb7;
+}
+
+.footer p {
+    font-size: 1.2rem;
+    opacity: 0;
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: justify;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .timeline::before { left: 30px; }
+    .timeline-year { 
+        left: 50%; 
+        top: -50px;
+        transform: translateX(-50%);
+    }
+    .hero h1 { font-size: 2.5rem; }
+    .timeline-content h2 { font-size: 2rem; }
+    
+    /* Mobile timeline content paragraph margins */
+    .timeline-content p {
+        margin-right: 0px !important;
+    }
+    
+    /* Mobile timeline layout - stack everything vertically */
+    .timeline-item {
+        display: block !important; /* Override flex layout */
+        margin: 100px 0 !important; /* Reduce spacing */
+        min-height: auto !important; /* Remove min-height */
+        align-items: stretch !important;
+    }
+    
+    /* Mobile timeline content */
+    .timeline-content {
+        width: 90% !important;
+        margin: 0 5% 20px 5% !important;
+        position: relative !important;
+    }
+    
+    /* Mobile timeline image - stack below content */
+    .timeline-image {
+        position: relative !important;
+        width: 90% !important;
+        height: 600px !important;
+        margin: -25px 5% 0 5% !important;
+        left: auto !important;
+        right: auto !important;
+        transform: none !important;
+        opacity: 1 !important;
+        background-image: url('images/300x900/1-mobile-337x600.jpg') !important;
+    }
+    
+    /* Reset desktop positioning for mobile */
+    .timeline-item:nth-child(odd) .timeline-content,
+    .timeline-item:nth-child(even) .timeline-content {
+        margin: 0 5% 20px 5% !important;
+    }
+    
+    .timeline-item:nth-child(odd) .timeline-image,
+    .timeline-item:nth-child(even) .timeline-image {
+        position: relative !important;
+        left: auto !important;
+        right: auto !important;
+        margin: -25px 5% 0 5% !important;
+    }
+    
+    /* Mobile hero section height reduction */
+    .hero {
+        height: 50vh; /* 50% of viewport height for mobile */
+        min-height: 300px; /* Reduced minimum height for better mobile experience */
+    }
+    
+    /* Mobile hero content optimization */
+    .hero-content {
+        max-width: calc(100vw - 20px); /* Full width minus 10px on each side */
+        margin: 0 10px; /* 10px margins on both sides */
+        padding: 20px 15px; /* Further reduced padding for smaller height */
+        width: calc(100% - 20px); /* Ensure it doesn't exceed viewport */
+    }
+    
+    /* Mobile logo sizing */
+    .hero-content img {
+        width: 250px; /* Slightly smaller logo for reduced height */
+        max-width: 100%; /* Responsive within container */
+        margin-bottom: 15px; /* Reduced margin */
+    }
+    
+    /* Mobile text sizing */
+    .hero-content .subtitle {
+        font-size: 1.1rem; /* Slightly smaller subtitle */
+        margin-bottom: 0.8rem; /* Reduced margin */
+    }
+    
+    .hero-content .year {
+        font-size: 0.95rem; /* Slightly smaller year text */
+    }
+    
+    /* Mobile optimizations for 1920x1080 hero image */
+    .hero-bg {
+        top: 0;
+        left: -2%;
+        width: 104%;
+        height: calc(50% + 50px); /* Height extends 50px below center point */
+        background-attachment: scroll; /* Better performance on mobile */
+        background-size: cover;
+        background-position: top center; /* Position image from top */
+    }
+    
+    /* Mobile footer logo sizing */
+    .footer img {
+        width: 100% !important;
+    }
+    
+    /* Mobile timeline stats layout - stack logo below other stats */
+    .timeline .timeline-stats {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 20px !important;
+    }
+    
+    .timeline .timeline-stats .stat:not(.logo-stat) {
+        display: inline-block;
+        margin: 0 15px 20px 15px;
+    }
+    
+    .timeline .timeline-stats .logo-stat {
+        margin-top: 10px;
+        margin-left: 0 !important;
+        order: 3;
+    }
+}
+
+/* Desktop override - ensure row layout on larger screens */
+@media (min-width: 769px) {
+    .timeline .timeline-stats {
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 30px !important;
+    }
+    
+    .timeline .timeline-stats .logo-stat {
+        margin-left: auto !important;
+        margin-top: 0 !important;
+        order: initial !important;
+    }
+    
+    .timeline .timeline-stats .stat:not(.logo-stat) {
+        margin: 0 !important;
+        display: block !important;
+    }
+}
+
+/* Tablet and medium screens */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .hero-bg {
+        top: -3%;
+        left: -3%;
+        width: 106%;
+        height: 106%;
+    }
+}
+
+/* Large screens - optimize for 1920x1080 */
+@media (min-width: 1920px) {
+    .hero-bg {
+        top: -5%;
+        left: -5%;
+        width: 110%;
+        height: 110%;
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+    }
+}
+
+/* Ultra-wide screens */
+@media (min-width: 2560px) {
+    .hero-bg {
+        background-size: cover;
+        background-position: center center;
+    }
+}

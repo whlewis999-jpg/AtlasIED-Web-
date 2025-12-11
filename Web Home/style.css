@@ -1,0 +1,7 @@
+/* Mobile-specific: Make .friends-card img 200% larger */
+@media (max-width: 600px) {
+  .friends-card img {
+    width: 200%;
+    height: auto;
+  }
+}
